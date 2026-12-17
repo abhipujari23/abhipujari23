@@ -1,28 +1,71 @@
-# 💫 About Me:
-🔭 I am currently working on creating few penetration Testing tools<br>👯 I am looking to collaborate on few of my projects<br>
+# Hi, I'm Abhishek 👋
 
+### Java Backend Development · Software Engineering
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/martian.crystal) 
+Currently working at Amazon in Concession Abuse Prevention,
+I'm transitioning into software development through hands-on
+Java projects.
 
-# 💻 Tech Stack:
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abhipujari23&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=abhipujari23&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhipujari23&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=abhipujari23&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I enjoy identifying edge cases, understanding why software
+fails and building systems that handle unexpected behaviour.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=abhipujari23&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/abhipujari) 
+## 🛠️ Technology Stack
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 🚀 Currently Building
+
+### Inventory Management System (IMS-100)
+
+A Java-based console application designed around real-world
+retail inventory requirements.
+
+- Product lifecycle and inventory management
+- Multi-product checkout with pre-validation
+- Immutable transaction history
+- Monetary calculations using BigDecimal
+- Automated unit and parameterized testing
+
+**Engineering decisions**
+
+Every product in a checkout is validated before inventory
+is modified, preventing partial stock deductions when
+validation fails.
+
+Completed transactions preserve historical product information
+even when inventory records change.
+
+---
+
+## 🧠 Engineering Interests
+
+- Defensive programming
+- Object-oriented design
+- Data integrity and immutability
+- Automated testing and regression prevention
+- Backend architecture
+
+---
+
+## 📚 Learning Roadmap
+
+| Technology | Progress |
+|---|---|
+| Core Java | 🟢 In progress |
+| JUnit 5 | 🟢 In progress |
+| JDBC | ⚪ Upcoming |
+| Spring Boot | ⚪ Upcoming |
+| REST APIs | ⚪ Upcoming |
+
+---
+
+> Verification first, execution last.
